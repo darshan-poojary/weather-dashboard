@@ -1,1478 +1,1559 @@
 [
   {
-    "lat": 6.7,
-    "lon": 87.74,
-    "temp": 219.68081665039062,
+    "lat": 7.76,
+    "lon": 85.46000000000001,
+    "temp": 216.1772003173828,
     "count": 16,
     "severity": "Moderate",
     "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 6.73,
-    "lon": 87.67,
-    "temp": 220.0438690185547,
+    "lat": 7.21,
+    "lon": 86.22,
+    "temp": 217.32545471191406,
     "count": 16,
     "severity": "Moderate",
     "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 6.73,
-    "lon": 85.01,
-    "temp": 220.40447998046875,
-    "count": 16,
+    "lat": 6.92,
+    "lon": 87.60000000000001,
+    "temp": 218.07711791992188,
+    "count": 15,
     "severity": "Moderate",
     "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.73,
-    "lon": 84.94,
-    "temp": 220.7626953125,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 5.89,
-    "lon": 84.97,
-    "temp": 220.7626953125,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.95,
-    "lon": 86.21000000000001,
-    "temp": 221.11854553222656,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.88,
-    "lon": 87.53,
-    "temp": 221.11854553222656,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.88,
-    "lon": 87.64,
-    "temp": 221.82334899902344,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.91,
-    "lon": 86.03,
-    "temp": 222.51919555664062,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.91,
-    "lon": 85.12,
-    "temp": 222.51919555664062,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.8,
-    "lon": 85.08,
-    "temp": 222.51919555664062,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.12,
-    "lon": 96.91,
-    "temp": 222.86386108398438,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.1000000000000005,
-    "lon": 85.63,
-    "temp": 222.86386108398438,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.0600000000000005,
-    "lon": 85.23,
-    "temp": 222.86386108398438,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.99,
-    "lon": 87.38,
-    "temp": 222.86386108398438,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.87,
-    "lon": 85.01,
-    "temp": 222.86386108398438,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.28,
-    "lon": 85.56,
-    "temp": 223.2063751220703,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.09,
-    "lon": 85.56,
-    "temp": 223.2063751220703,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.8,
-    "lon": 84.86,
-    "temp": 223.2063751220703,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.09,
-    "lon": 97.44,
-    "temp": 223.5467987060547,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.17,
-    "lon": 85.67,
-    "temp": 223.5467987060547,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.95,
-    "lon": 87.24,
-    "temp": 223.5467987060547,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.21,
-    "lon": 96.44,
-    "temp": 223.88516235351562,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
     "lat": 7.32,
-    "lon": 85.45,
-    "temp": 223.88516235351562,
+    "lon": 86.73,
+    "temp": 219.18484497070312,
     "count": 16,
     "severity": "Moderate",
     "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.84,
-    "lon": 85.85000000000001,
-    "temp": 223.88516235351562,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.28,
-    "lon": 97.19,
-    "temp": 224.22149658203125,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.33,
-    "lon": 88.22,
-    "temp": 224.22149658203125,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.17,
-    "lon": 96.72,
-    "temp": 224.5558319091797,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.13,
-    "lon": 85.05,
-    "temp": 224.5558319091797,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.55,
-    "lon": 86.28,
-    "temp": 224.5558319091797,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.91,
-    "lon": 86.81,
-    "temp": 224.88818359375,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.43,
-    "lon": 85.60000000000001,
-    "temp": 224.88818359375,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.87,
-    "lon": 84.83,
-    "temp": 224.88818359375,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.62,
-    "lon": 86.36,
-    "temp": 225.21861267089844,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.55,
-    "lon": 86.21000000000001,
-    "temp": 225.21861267089844,
-    "count": 13,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.29,
-    "lon": 97.49000000000001,
-    "temp": 225.547119140625,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 36.84,
-    "lon": 97.83,
-    "temp": 225.547119140625,
-    "count": 14,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.35,
-    "lon": 96.13,
-    "temp": 225.87374877929688,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 36.85,
-    "lon": 97.97,
-    "temp": 225.87374877929688,
-    "count": 12,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.66,
-    "lon": 88.33,
-    "temp": 225.87374877929688,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.55,
-    "lon": 86.61,
-    "temp": 225.87374877929688,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.48,
-    "lon": 88.36,
-    "temp": 225.87374877929688,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.5,
-    "lon": 85.75,
-    "temp": 226.19851684570312,
-    "count": 14,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.6000000000000005,
-    "lon": 65.02,
-    "temp": 226.19851684570312,
-    "count": 8,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.55,
-    "lon": 86.14,
-    "temp": 226.19851684570312,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.15,
-    "lon": 87.26,
-    "temp": 226.19851684570312,
-    "count": 10,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.4,
-    "lon": 97.42,
-    "temp": 226.52146911621094,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.7700000000000005,
-    "lon": 86.54,
-    "temp": 226.52146911621094,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.54,
-    "lon": 77.10000000000001,
-    "temp": 226.84262084960938,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.140000000000001,
-    "lon": 87.31,
-    "temp": 226.84262084960938,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.55,
-    "lon": 88.37,
-    "temp": 226.84262084960938,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.51,
-    "lon": 97.69,
-    "temp": 227.1619873046875,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 19.73,
-    "lon": 95.84,
-    "temp": 227.1619873046875,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.46,
-    "lon": 85.31,
-    "temp": 227.1619873046875,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.65,
-    "lon": 85.42,
-    "temp": 227.4796142578125,
-    "count": 10,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.5,
-    "lon": 85.42,
-    "temp": 227.4796142578125,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.98,
-    "lon": 84.25,
-    "temp": 227.4796142578125,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.87,
-    "lon": 84.68,
-    "temp": 227.4796142578125,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.7700000000000005,
-    "lon": 86.69,
-    "temp": 227.4796142578125,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 14.94,
-    "lon": 80.31,
-    "temp": 227.79551696777344,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.17,
-    "lon": 84.79,
-    "temp": 227.79551696777344,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.0600000000000005,
-    "lon": 86.91,
-    "temp": 227.79551696777344,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.0600000000000005,
-    "lon": 87.02,
-    "temp": 227.79551696777344,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.98,
-    "lon": 84.87,
-    "temp": 227.79551696777344,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.7700000000000005,
-    "lon": 86.39,
-    "temp": 227.79551696777344,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.33,
-    "lon": 88.44,
-    "temp": 227.79551696777344,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.36,
-    "lon": 97.9,
-    "temp": 228.10972595214844,
-    "count": 13,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.64,
-    "lon": 77.28,
-    "temp": 228.10972595214844,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.83,
-    "lon": 86.63,
-    "temp": 228.10972595214844,
-    "count": 10,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.17,
-    "lon": 84.69,
-    "temp": 228.10972595214844,
-    "count": 14,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.09,
-    "lon": 84.32000000000001,
-    "temp": 228.10972595214844,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.0200000000000005,
-    "lon": 84.43,
-    "temp": 228.10972595214844,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 5.37,
-    "lon": 84.82000000000001,
-    "temp": 228.10972595214844,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.57,
-    "lon": 86.71000000000001,
-    "temp": 228.42225646972656,
-    "count": 10,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.27,
-    "lon": 87.67,
-    "temp": 228.42225646972656,
-    "count": 12,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.89,
-    "lon": 87.35000000000001,
-    "temp": 228.73313903808594,
-    "count": 6,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.37,
-    "lon": 87.59,
-    "temp": 228.73313903808594,
-    "count": 10,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.89,
-    "lon": 76.8,
-    "temp": 228.73313903808594,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.51,
-    "lon": 88.25,
-    "temp": 228.73313903808594,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.4,
-    "lon": 88.62,
-    "temp": 228.73313903808594,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.18,
-    "lon": 87.08,
-    "temp": 228.73313903808594,
-    "count": 14,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.72,
-    "lon": 85.68,
-    "temp": 229.04238891601562,
-    "count": 13,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.63,
-    "lon": 77.42,
-    "temp": 229.04238891601562,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 13.23,
-    "lon": 80.29,
-    "temp": 229.04238891601562,
-    "count": 10,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.13,
-    "lon": 86.91,
-    "temp": 229.04238891601562,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.95,
-    "lon": 86.91,
-    "temp": 229.04238891601562,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.73,
-    "lon": 86.87,
-    "temp": 229.04238891601562,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.48,
-    "lon": 88.18,
-    "temp": 229.04238891601562,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.36,
-    "lon": 85.23,
-    "temp": 229.04238891601562,
-    "count": 6,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.83,
-    "lon": 86.92,
-    "temp": 229.35003662109375,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.47,
-    "lon": 86.84,
-    "temp": 229.35003662109375,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.300000000000004,
-    "lon": 85.98,
-    "temp": 229.35003662109375,
-    "count": 7,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.31,
-    "lon": 86.08,
-    "temp": 229.35003662109375,
-    "count": 14,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 36.92,
-    "lon": 97.21000000000001,
-    "temp": 229.35003662109375,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.79,
-    "lon": 76.62,
-    "temp": 229.35003662109375,
-    "count": 13,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.69,
-    "lon": 76.72,
-    "temp": 229.35003662109375,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 5.55,
-    "lon": 82.76,
-    "temp": 229.35003662109375,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.89,
-    "lon": 87.11,
-    "temp": 229.65609741210938,
-    "count": 7,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.62,
-    "lon": 86.43,
-    "temp": 229.65609741210938,
-    "count": 5,
-    "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.49,
-    "lon": 82.32000000000001,
-    "temp": 229.65609741210938,
-    "count": 12,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.52,
-    "lon": 86.37,
-    "temp": 229.65609741210938,
-    "count": 8,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.44,
-    "lon": 82.51,
-    "temp": 229.65609741210938,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.47,
-    "lon": 87.36,
-    "temp": 229.65609741210938,
-    "count": 14,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.39,
-    "lon": 83.78,
-    "temp": 229.65609741210938,
-    "count": 6,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 12.93,
-    "lon": 79.73,
-    "temp": 229.65609741210938,
-    "count": 7,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 12.85,
-    "lon": 79.77,
-    "temp": 229.65609741210938,
-    "count": 13,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.76,
-    "lon": 84.25,
-    "temp": 229.65609741210938,
-    "count": 16,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.550000000000004,
-    "lon": 82.7,
-    "temp": 229.96058654785156,
-    "count": 8,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 36.04,
-    "lon": 76.74,
-    "temp": 229.96058654785156,
-    "count": 7,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.99,
-    "lon": 76.65,
-    "temp": 229.96058654785156,
-    "count": 7,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.24,
-    "lon": 84.25,
-    "temp": 229.96058654785156,
-    "count": 12,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.76,
-    "lon": 84.57000000000001,
-    "temp": 229.96058654785156,
-    "count": 9,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.140000000000001,
-    "lon": 84.9,
-    "temp": 229.96058654785156,
-    "count": 8,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.49,
-    "lon": 81.95,
-    "temp": 230.2635498046875,
-    "count": 8,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.53,
-    "lon": 87.27,
-    "temp": 230.2635498046875,
-    "count": 9,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.39,
-    "lon": 77.34,
-    "temp": 230.2635498046875,
-    "count": 15,
-    "severity": "Moderate",
-    "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 20.56,
-    "lon": 96.83,
-    "temp": 230.2635498046875,
-    "count": 8,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 19.82,
-    "lon": 96.09,
-    "temp": 230.2635498046875,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 7.94,
-    "lon": 85.71000000000001,
-    "temp": 230.2635498046875,
-    "count": 6,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.95,
-    "lon": 84.10000000000001,
-    "temp": 230.2635498046875,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.49,
-    "lon": 82.14,
-    "temp": 230.56497192382812,
-    "count": 12,
-    "severity": "Moderate",
-    "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.18,
-    "lon": 82.7,
-    "temp": 230.56497192382812,
-    "count": 6,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 35.74,
-    "lon": 77.18,
-    "temp": 230.56497192382812,
-    "count": 7,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 20.03,
-    "lon": 96.48,
-    "temp": 230.56497192382812,
-    "count": 5,
-    "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.32,
-    "lon": 84.68,
-    "temp": 230.56497192382812,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.77,
-    "lon": 85.44,
-    "temp": 230.86489868164062,
-    "count": 9,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.4,
-    "lon": 84.06,
-    "temp": 230.86489868164062,
-    "count": 4,
-    "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.34,
-    "lon": 84.2,
-    "temp": 230.86489868164062,
-    "count": 6,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.29,
-    "lon": 82.65,
-    "temp": 230.86489868164062,
-    "count": 5,
-    "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 12.85,
-    "lon": 79.55,
-    "temp": 230.86489868164062,
-    "count": 7,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
     "lat": 7.28,
-    "lon": 84.9,
-    "temp": 230.86489868164062,
-    "count": 10,
+    "lon": 86.98,
+    "temp": 219.18484497070312,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 6.73,
-    "lon": 84.06,
-    "temp": 230.86489868164062,
-    "count": 6,
+    "lat": 7.24,
+    "lon": 86.55,
+    "temp": 219.5489959716797,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.82,
-    "lon": 85.97,
-    "temp": 231.16336059570312,
-    "count": 5,
+    "lat": 7.0600000000000005,
+    "lon": 87.27,
+    "temp": 219.5489959716797,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.65,
-    "lon": 82.8,
-    "temp": 231.16336059570312,
-    "count": 3,
+    "lat": 6.88,
+    "lon": 86.8,
+    "temp": 219.5489959716797,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 4,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.4,
-    "lon": 84.44,
-    "temp": 231.16336059570312,
-    "count": 5,
+    "lat": 7.83,
+    "lon": 85.35000000000001,
+    "temp": 219.9106903076172,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.14,
-    "lon": 84.57000000000001,
-    "temp": 231.16336059570312,
-    "count": 4,
+    "lat": 7.28,
+    "lon": 86.87,
+    "temp": 219.9106903076172,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 35.94,
-    "lon": 77.07000000000001,
-    "temp": 231.16336059570312,
-    "count": 6,
+    "lat": 7.17,
+    "lon": 86.95,
+    "temp": 219.9106903076172,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 35.34,
-    "lon": 76.98,
-    "temp": 231.16336059570312,
-    "count": 8,
+    "lat": 7.390000000000001,
+    "lon": 86.66,
+    "temp": 220.26995849609375,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 6.73,
-    "lon": 86.14,
-    "temp": 231.16336059570312,
-    "count": 10,
+    "lat": 7.32,
+    "lon": 86.44,
+    "temp": 220.26995849609375,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 6.69,
-    "lon": 87.31,
-    "temp": 231.16336059570312,
-    "count": 11,
-    "severity": "Moderate",
-    "radius_km": 7,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 5.3100000000000005,
-    "lon": 88.09,
-    "temp": 231.16336059570312,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.39,
-    "lon": 83.92,
-    "temp": 231.46034240722656,
-    "count": 4,
-    "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.29,
-    "lon": 83.17,
-    "temp": 231.46034240722656,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.95,
-    "lon": 86.72,
-    "temp": 231.46034240722656,
+    "lat": 7.28,
+    "lon": 87.09,
+    "temp": 220.26995849609375,
     "count": 15,
     "severity": "Moderate",
     "radius_km": 9,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 6.73,
-    "lon": 87.16,
-    "temp": 231.46034240722656,
+    "lat": 10.49,
+    "lon": 66.81,
+    "temp": 220.62684631347656,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.61,
+    "lon": 86.81,
+    "temp": 220.98138427734375,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.390000000000001,
+    "lon": 86.36,
+    "temp": 220.98138427734375,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.68,
+    "lon": 85.2,
+    "temp": 221.3336181640625,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.7,
+    "lon": 87.89,
+    "temp": 221.68359375,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 10.53,
+    "lon": 66.53,
+    "temp": 222.03135681152344,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.57,
+    "lon": 85.2,
+    "temp": 222.03135681152344,
+    "count": 11,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.54,
+    "lon": 86.44,
+    "temp": 222.03135681152344,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.17,
+    "lon": 86.73,
+    "temp": 222.03135681152344,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.1000000000000005,
+    "lon": 87.13,
+    "temp": 222.03135681152344,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 10.68,
+    "lon": 66.56,
+    "temp": 222.3769073486328,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 10.64,
+    "lon": 66.49,
+    "temp": 222.3769073486328,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 10.57,
+    "lon": 66.45,
+    "temp": 222.3769073486328,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.43,
+    "lon": 86.29,
+    "temp": 222.3769073486328,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.65,
+    "lon": 86.55,
+    "temp": 223.0615997314453,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.61,
+    "lon": 86.62,
+    "temp": 223.0615997314453,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 5.82,
+    "lon": 88.03,
+    "temp": 223.0615997314453,
+    "count": 15,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 5.05,
+    "lon": 85.65,
+    "temp": 223.0615997314453,
+    "count": 10,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 10.8,
+    "lon": 66.44,
+    "temp": 223.4008026123047,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.57,
+    "lon": 86.33,
+    "temp": 223.7379608154297,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 5.05,
+    "lon": 85.47,
+    "temp": 223.7379608154297,
+    "count": 10,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.84,
+    "lon": 86.69,
+    "temp": 224.07308959960938,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.7700000000000005,
+    "lon": 87.78,
+    "temp": 224.07308959960938,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 8.05,
+    "lon": 85.17,
+    "temp": 224.73739624023438,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 5.82,
+    "lon": 87.92,
+    "temp": 225.3939971923828,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.49,
+    "lon": 76.81,
+    "temp": 225.719482421875,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 27.93,
+    "lon": 86.41,
+    "temp": 225.719482421875,
     "count": 13,
     "severity": "Moderate",
     "radius_km": 8,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.730000000000004,
-    "lon": 87.34,
-    "temp": 231.75587463378906,
-    "count": 3,
+    "lat": 10.790000000000001,
+    "lon": 66.67,
+    "temp": 225.719482421875,
+    "count": 16,
     "severity": "Moderate",
-    "radius_km": 4,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.34,
-    "lon": 83.54,
-    "temp": 231.75587463378906,
+    "lat": 28.02,
+    "lon": 86.54,
+    "temp": 226.04312133789062,
+    "count": 13,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.8100000000000005,
+    "lon": 87.56,
+    "temp": 226.04312133789062,
+    "count": 15,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 34.64,
+    "lon": 77.84,
+    "temp": 226.36492919921875,
+    "count": 10,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.49,
+    "lon": 76.72,
+    "temp": 226.68496704101562,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.63,
+    "lon": 76.98,
+    "temp": 227.0032196044922,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 28.240000000000002,
+    "lon": 86.76,
+    "temp": 227.0032196044922,
+    "count": 9,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 10.72,
+    "lon": 66.87,
+    "temp": 227.0032196044922,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.54,
+    "lon": 86.15,
+    "temp": 227.0032196044922,
+    "count": 13,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.11,
+    "lon": 87.26,
+    "temp": 227.0032196044922,
+    "count": 10,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.07,
+    "lon": 87.92,
+    "temp": 227.0032196044922,
+    "count": 15,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 8.16,
+    "lon": 85.72,
+    "temp": 227.3197479248047,
+    "count": 11,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.83,
+    "lon": 86.37,
+    "temp": 227.3197479248047,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 10.790000000000001,
+    "lon": 66.83,
+    "temp": 227.6345672607422,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 5.93,
+    "lon": 88.17,
+    "temp": 227.6345672607422,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 37.96,
+    "lon": 81.33,
+    "temp": 227.9476776123047,
     "count": 5,
     "severity": "Moderate",
     "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.24,
-    "lon": 84.81,
-    "temp": 231.75587463378906,
+    "lat": 37.96,
+    "lon": 81.66,
+    "temp": 227.9476776123047,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.01,
+    "lon": 77.89,
+    "temp": 227.9476776123047,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.07,
+    "lon": 87.81,
+    "temp": 227.9476776123047,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.0,
+    "lon": 88.10000000000001,
+    "temp": 227.9476776123047,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 5.96,
+    "lon": 87.84,
+    "temp": 227.9476776123047,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 35.84,
+    "lon": 76.8,
+    "temp": 228.25914001464844,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.44,
+    "lon": 76.55,
+    "temp": 228.25914001464844,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 17.22,
+    "lon": 81.54,
+    "temp": 228.25914001464844,
+    "count": 15,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 35.94,
+    "lon": 76.61,
+    "temp": 228.56895446777344,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 31.96,
+    "lon": 77.81,
+    "temp": 228.56895446777344,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 31.77,
+    "lon": 77.73,
+    "temp": 228.56895446777344,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 18.41,
+    "lon": 77.05,
+    "temp": 228.56895446777344,
     "count": 6,
     "severity": "Moderate",
     "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 35.43,
-    "lon": 77.57000000000001,
-    "temp": 231.75587463378906,
+    "lat": 37.910000000000004,
+    "lon": 82.0,
+    "temp": 228.8771514892578,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 36.04,
+    "lon": 76.7,
+    "temp": 228.8771514892578,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.67,
+    "lon": 77.33,
+    "temp": 228.8771514892578,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.89,
+    "lon": 71.45,
+    "temp": 228.8771514892578,
+    "count": 13,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.86,
+    "lon": 65.4,
+    "temp": 228.8771514892578,
     "count": 5,
     "severity": "Moderate",
     "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 13.0,
-    "lon": 79.36,
-    "temp": 231.75587463378906,
-    "count": 2,
+    "lat": 5.8500000000000005,
+    "lon": 88.32000000000001,
+    "temp": 228.8771514892578,
+    "count": 9,
     "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.88,
-    "lon": 85.87,
-    "temp": 232.04998779296875,
-    "count": 3,
-    "severity": "Moderate",
-    "radius_km": 4,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.44,
-    "lon": 81.81,
-    "temp": 232.04998779296875,
-    "count": 4,
+    "lat": 29.7,
+    "lon": 84.92,
+    "temp": 229.18374633789062,
+    "count": 5,
     "severity": "Moderate",
     "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
-    "lat": 37.1,
-    "lon": 97.94,
-    "temp": 232.04998779296875,
-    "count": 3,
+    "lat": 28.54,
+    "lon": 84.84,
+    "temp": 229.18374633789062,
+    "count": 11,
     "severity": "Moderate",
-    "radius_km": 4,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 28.11,
-    "lon": 86.71000000000001,
-    "temp": 232.04998779296875,
-    "count": 3,
-    "severity": "Moderate",
-    "radius_km": 4,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 19.990000000000002,
-    "lon": 96.39,
-    "temp": 232.04998779296875,
-    "count": 4,
-    "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 12.97,
-    "lon": 80.18,
-    "temp": 232.04998779296875,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.58,
-    "lon": 84.17,
-    "temp": 232.04998779296875,
-    "count": 6,
-    "severity": "Moderate",
-    "radius_km": 6,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 6.26,
-    "lon": 88.07000000000001,
-    "temp": 232.04998779296875,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.19,
-    "lon": 84.48,
-    "temp": 232.3426971435547,
-    "count": 4,
-    "severity": "Moderate",
-    "radius_km": 5,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.4,
-    "lon": 84.72,
-    "temp": 232.63401794433594,
-    "count": 3,
-    "severity": "Moderate",
-    "radius_km": 4,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 37.13,
-    "lon": 82.60000000000001,
-    "temp": 232.63401794433594,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 13.34,
-    "lon": 80.32000000000001,
-    "temp": 232.63401794433594,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
-  },
-  {
-    "lat": 13.3,
-    "lon": 80.43,
-    "temp": 232.63401794433594,
-    "count": 2,
-    "severity": "Moderate",
-    "radius_km": 3,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
   },
   {
     "lat": 27.84,
-    "lon": 86.49,
-    "temp": 232.92396545410156,
+    "lon": 86.99,
+    "temp": 229.18374633789062,
+    "count": 8,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 27.75,
+    "lon": 86.65,
+    "temp": 229.18374633789062,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 27.67,
+    "lon": 86.85000000000001,
+    "temp": 229.18374633789062,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.28,
+    "lon": 71.22,
+    "temp": 229.18374633789062,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.41,
+    "lon": 65.42,
+    "temp": 229.18374633789062,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 31.68,
+    "lon": 77.87,
+    "temp": 229.48875427246094,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 28.580000000000002,
+    "lon": 83.8,
+    "temp": 229.48875427246094,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 23.18,
+    "lon": 71.67,
+    "temp": 229.48875427246094,
+    "count": 10,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.87,
+    "lon": 86.59,
+    "temp": 229.48875427246094,
+    "count": 11,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 37.81,
+    "lon": 81.76,
+    "temp": 229.79222106933594,
+    "count": 9,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.76,
+    "lon": 77.55,
+    "temp": 229.79222106933594,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.15,
+    "lon": 77.71000000000001,
+    "temp": 229.79222106933594,
+    "count": 15,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 31.720000000000002,
+    "lon": 78.08,
+    "temp": 229.79222106933594,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 28.490000000000002,
+    "lon": 84.63,
+    "temp": 229.79222106933594,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.2,
+    "lon": 79.16,
+    "temp": 229.79222106933594,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 16.06,
+    "lon": 80.15,
+    "temp": 229.79222106933594,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 36.2,
+    "lon": 76.03,
+    "temp": 230.09414672851562,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 35.99,
+    "lon": 76.88,
+    "temp": 230.09414672851562,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 33.01,
+    "lon": 76.60000000000001,
+    "temp": 230.09414672851562,
+    "count": 9,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.09,
+    "lon": 78.85000000000001,
+    "temp": 230.09414672851562,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 28.580000000000002,
+    "lon": 85.01,
+    "temp": 230.09414672851562,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 27.76,
+    "lon": 86.9,
+    "temp": 230.09414672851562,
+    "count": 8,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.6,
+    "lon": 71.55,
+    "temp": 230.09414672851562,
+    "count": 11,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.53,
+    "lon": 70.87,
+    "temp": 230.09414672851562,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.37,
+    "lon": 70.72,
+    "temp": 230.09414672851562,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.32,
+    "lon": 71.09,
+    "temp": 230.09414672851562,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.21,
+    "lon": 70.62,
+    "temp": 230.09414672851562,
+    "count": 9,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.72,
+    "lon": 86.15,
+    "temp": 230.09414672851562,
+    "count": 10,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 37.96,
+    "lon": 82.42,
+    "temp": 230.39456176757812,
     "count": 3,
     "severity": "Moderate",
     "radius_km": 4,
-    "updated": "22-Dec-2026 03:27 UTC"
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 36.35,
+    "lon": 76.49,
+    "temp": 230.39456176757812,
+    "count": 8,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 36.15,
+    "lon": 76.41,
+    "temp": 230.39456176757812,
+    "count": 10,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 28.84,
+    "lon": 84.01,
+    "temp": 230.39456176757812,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.36,
+    "lon": 71.21000000000001,
+    "temp": 230.39456176757812,
+    "count": 11,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.38,
+    "lon": 65.34,
+    "temp": 230.39456176757812,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 33.1,
+    "lon": 76.99,
+    "temp": 230.6934814453125,
+    "count": 13,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.28,
+    "lon": 78.58,
+    "temp": 230.6934814453125,
+    "count": 14,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.01,
+    "lon": 77.59,
+    "temp": 230.6934814453125,
+    "count": 16,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 31.86,
+    "lon": 78.12,
+    "temp": 230.6934814453125,
+    "count": 15,
+    "severity": "Moderate",
+    "radius_km": 9,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.61,
+    "lon": 70.94,
+    "temp": 230.6934814453125,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.45,
+    "lon": 70.8,
+    "temp": 230.6934814453125,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.2,
+    "lon": 85.12,
+    "temp": 230.6934814453125,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 31.92,
+    "lon": 77.29,
+    "temp": 230.9909210205078,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 31.68,
+    "lon": 77.56,
+    "temp": 230.9909210205078,
+    "count": 9,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 23.580000000000002,
+    "lon": 72.4,
+    "temp": 230.9909210205078,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 21.88,
+    "lon": 70.28,
+    "temp": 230.9909210205078,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 6.78,
+    "lon": 65.33,
+    "temp": 230.9909210205078,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 37.96,
+    "lon": 81.05,
+    "temp": 231.28689575195312,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 36.32,
+    "lon": 75.18,
+    "temp": 231.28689575195312,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 33.01,
+    "lon": 76.42,
+    "temp": 231.28689575195312,
+    "count": 3,
+    "severity": "Moderate",
+    "radius_km": 4,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.43,
+    "lon": 78.0,
+    "temp": 231.28689575195312,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.28,
+    "lon": 78.89,
+    "temp": 231.28689575195312,
+    "count": 11,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.15,
+    "lon": 77.54,
+    "temp": 231.28689575195312,
+    "count": 11,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 28.51,
+    "lon": 86.81,
+    "temp": 231.28689575195312,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 23.61,
+    "lon": 79.16,
+    "temp": 231.28689575195312,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.78,
+    "lon": 71.01,
+    "temp": 231.28689575195312,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 19.78,
+    "lon": 78.51,
+    "temp": 231.28689575195312,
+    "count": 3,
+    "severity": "Moderate",
+    "radius_km": 4,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 15.94,
+    "lon": 80.03,
+    "temp": 231.28689575195312,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.0200000000000005,
+    "lon": 85.08,
+    "temp": 231.28689575195312,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 36.15,
+    "lon": 75.94,
+    "temp": 231.58145141601562,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 36.15,
+    "lon": 76.22,
+    "temp": 231.58145141601562,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 36.0,
+    "lon": 75.82000000000001,
+    "temp": 231.58145141601562,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.96,
+    "lon": 77.14,
+    "temp": 231.58145141601562,
+    "count": 9,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.42,
+    "lon": 78.49,
+    "temp": 231.58145141601562,
+    "count": 9,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.29,
+    "lon": 78.06,
+    "temp": 231.58145141601562,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.28,
+    "lon": 78.49,
+    "temp": 231.58145141601562,
+    "count": 11,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.1,
+    "lon": 77.36,
+    "temp": 231.58145141601562,
+    "count": 12,
+    "severity": "Moderate",
+    "radius_km": 8,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 28.45,
+    "lon": 85.17,
+    "temp": 231.58145141601562,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 20.3,
+    "lon": 73.45,
+    "temp": 231.58145141601562,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 17.02,
+    "lon": 81.27,
+    "temp": 231.58145141601562,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 35.95,
+    "lon": 76.15,
+    "temp": 231.8745880126953,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.38,
+    "lon": 77.83,
+    "temp": 231.8745880126953,
+    "count": 10,
+    "severity": "Moderate",
+    "radius_km": 7,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 23.09,
+    "lon": 71.88,
+    "temp": 231.8745880126953,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 19.98,
+    "lon": 73.35000000000001,
+    "temp": 231.8745880126953,
+    "count": 7,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 19.67,
+    "lon": 72.51,
+    "temp": 231.8745880126953,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.28,
+    "lon": 85.01,
+    "temp": 231.8745880126953,
+    "count": 3,
+    "severity": "Moderate",
+    "radius_km": 4,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 35.64,
+    "lon": 77.09,
+    "temp": 232.1663055419922,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 33.15,
+    "lon": 77.26,
+    "temp": 232.1663055419922,
+    "count": 3,
+    "severity": "Moderate",
+    "radius_km": 4,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.97,
+    "lon": 76.2,
+    "temp": 232.1663055419922,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.97,
+    "lon": 76.29,
+    "temp": 232.1663055419922,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 25.38,
+    "lon": 78.10000000000001,
+    "temp": 232.1663055419922,
+    "count": 3,
+    "severity": "Moderate",
+    "radius_km": 4,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 21.400000000000002,
+    "lon": 70.21000000000001,
+    "temp": 232.1663055419922,
+    "count": 3,
+    "severity": "Moderate",
+    "radius_km": 4,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 20.580000000000002,
+    "lon": 79.82000000000001,
+    "temp": 232.1663055419922,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 8.120000000000001,
+    "lon": 85.57000000000001,
+    "temp": 232.1663055419922,
+    "count": 3,
+    "severity": "Moderate",
+    "radius_km": 4,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 7.47,
+    "lon": 87.57000000000001,
+    "temp": 232.1663055419922,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 37.97,
+    "lon": 79.72,
+    "temp": 232.4566650390625,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 35.64,
+    "lon": 76.96000000000001,
+    "temp": 232.4566650390625,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.28,
+    "lon": 78.19,
+    "temp": 232.4566650390625,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.2,
+    "lon": 77.45,
+    "temp": 232.4566650390625,
+    "count": 6,
+    "severity": "Moderate",
+    "radius_km": 6,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 32.15,
+    "lon": 77.23,
+    "temp": 232.4566650390625,
+    "count": 4,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 31.92,
+    "lon": 77.16,
+    "temp": 232.4566650390625,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 27.97,
+    "lon": 86.2,
+    "temp": 232.4566650390625,
+    "count": 5,
+    "severity": "Moderate",
+    "radius_km": 5,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 24.03,
+    "lon": 73.14,
+    "temp": 232.4566650390625,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 23.06,
+    "lon": 71.55,
+    "temp": 232.4566650390625,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 20.38,
+    "lon": 73.48,
+    "temp": 232.4566650390625,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 35.85,
+    "lon": 76.39,
+    "temp": 232.74563598632812,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
+  },
+  {
+    "lat": 22.94,
+    "lon": 80.81,
+    "temp": 232.74563598632812,
+    "count": 2,
+    "severity": "Moderate",
+    "radius_km": 3,
+    "updated": "22-Dec-2026 10:38 UTC"
   }
 ]
